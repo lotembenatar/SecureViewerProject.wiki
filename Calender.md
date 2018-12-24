@@ -6,7 +6,10 @@
 4. 24/12 Shimrit Tzur
 5. 24/12 Barak Einav
 
-Rules:
+Roles:
+
 Shimrit Tzur - Academic supervisor
+
 Barak Einav - DAL owner and Industrial supervisor
+
 Shai Sarfaty - CSME security manager
